@@ -36,10 +36,10 @@ This package contains CUPS drivers (PPD) for the following printers:
 %prep
 
 %setup -q -n magicolor5430DL-%{version}
-%patch0 -p0
-%patch1 -p1 -b .automake-1_13
-%patch2 -p1 -b .cups-2_2
-%patch3 -p1 -b .lcms2
+%patch 0 -p0
+%patch 1 -p1 -b .automake-1_13
+%patch 2 -p1 -b .cups-2_2
+%patch 3 -p1 -b .lcms2
 
 # Fix copy of CUPS headers in kmlf.h
 perl -p -i -e 's:\bcups_strlcpy:_cups_strlcpy:g' src/kmlf.h
